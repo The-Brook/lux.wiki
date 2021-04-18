@@ -27,4 +27,5 @@
 
 ## Blocks Enderman can hold
 |Block name|Block ID|Light level|Remark|
+|:-------------|:-------------|:--:|:-----|
 |Brown Mushroom|minecraft:brown_mushroom|1||
