@@ -24,3 +24,7 @@
 |Minecart with Furnace|minecraft:furnace_minecart|13|Emit light only when fueled.|
 |End Crystal|minecraft:end_crystal|10||
 |Lit TNT|minecraft:tnt|5||
+
+## Blocks Enderman can hold
+|Block name|Block ID|Light level|Remark|
+|Brown Mushroom|minecraft:brown_mushroom|1||
