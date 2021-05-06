@@ -3,8 +3,11 @@ There are many different modules included in Lux. Some have different effects an
 ## Vanilla
 ### Players Holding Items
 
-When this module is active, players with a glowing item will emit light. It works in both main hand and off hand.
+Players with a glowing item will emit light. It works in both main hand and off hand.
 Lag level: medium
+
+### Items
+Items, item frames and glow item frames being or displaying glowing items will emit light. 
 
 ## Map Making
 
